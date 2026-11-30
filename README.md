@@ -14,12 +14,12 @@ x install vscodium
 
 ## Code insight
 
-Total: **11,402** lines of code across **73** files in the top 5 languages.
+Total: **11,403** lines of code across **73** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 6,752 | 0 | 9 | 12 |
-| Sh | 3,135 | 242 | 951 | 55 |
+| Sh | 3,136 | 241 | 951 | 55 |
 | XSL | 435 | 1 | 32 | 1 |
 | Bash | 374 | 124 | 84 | 4 |
 | TypeScript | 234 | 1 | 47 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.143.17232` (2026-10-28)
-- **Last commit**: 2026-10-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 180
 
 ## Popularity
 
-- **Stars**: 34,317 · **Forks**: 1,947 · **Open issues**: 1,796 · **Contributors**: 134
+- **Stars**: 34,339 · **Forks**: 1,950 · **Open issues**: 1,796 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 275 · **Merged PRs**: 751 · **Open PRs**: 21 · **Closed issues**: 1668 · **Open issues**: 128 · **Commits**: 1950
+- **Releases**: 275 · **Merged PRs**: 756 · **Open PRs**: 16 · **Closed issues**: 1668 · **Open issues**: 128 · **Commits**: 1954
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 7 | 1 | 10 | 0 |
-| last60d | 2026-09-30 | 3 | 14 | 13 | 10 | 29 | 27 |
-| 90d | 2026-08-31 | 4 | 24 | 16 | 15 | 43 | 50 |
-| last180d | 2026-06-02 | 5 | 63 | 18 | 26 | 74 | 83 |
-| 360d | 2025-12-04 | 21 | 160 | 19 | 114 | 102 | 226 |
-| last720d | 2024-12-09 | 73 | 278 | 20 | 358 | 113 | 583 |
+| 30d | 2026-10-31 | 0 | 0 | 6 | 1 | 10 | 4 |
+| last60d | 2026-10-01 | 3 | 19 | 8 | 10 | 28 | 27 |
+| 90d | 2026-09-01 | 4 | 29 | 10 | 15 | 42 | 42 |
+| last180d | 2026-06-03 | 5 | 68 | 13 | 25 | 74 | 87 |
+| 360d | 2025-12-05 | 21 | 165 | 14 | 114 | 102 | 230 |
+| last720d | 2024-12-10 | 73 | 283 | 15 | 358 | 113 | 586 |
 
 ## Release assets
 
@@ -259,4 +259,4 @@ Install metadata for vscodium lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T06:26:12Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:06:20Z._
