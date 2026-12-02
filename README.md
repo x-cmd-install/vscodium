@@ -30,7 +30,7 @@ Overall score: **5.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 7/29 approved changesets -- score normalized to 2
+- **Code-Review** (1/10) — Found 5/26 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,339 · **Forks**: 1,950 · **Open issues**: 1,796 · **Contributors**: 134
+- **Stars**: 34,375 · **Forks**: 1,950 · **Open issues**: 1,796 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 275 · **Merged PRs**: 756 · **Open PRs**: 16 · **Closed issues**: 1668 · **Open issues**: 128 · **Commits**: 1954
+- **Releases**: 275 · **Merged PRs**: 756 · **Open PRs**: 18 · **Closed issues**: 1669 · **Open issues**: 127 · **Commits**: 1954
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 6 | 1 | 10 | 4 |
-| last60d | 2026-10-01 | 3 | 19 | 8 | 10 | 28 | 27 |
-| 90d | 2026-09-01 | 4 | 29 | 10 | 15 | 42 | 42 |
-| last180d | 2026-06-03 | 5 | 68 | 13 | 25 | 74 | 87 |
-| 360d | 2025-12-05 | 21 | 165 | 14 | 114 | 102 | 230 |
-| last720d | 2024-12-10 | 73 | 283 | 15 | 358 | 113 | 586 |
+| 30d | 2026-11-02 | 0 | 0 | 8 | 2 | 9 | 4 |
+| last60d | 2026-10-03 | 3 | 19 | 10 | 10 | 27 | 27 |
+| 90d | 2026-09-03 | 4 | 26 | 12 | 16 | 39 | 42 |
+| last180d | 2026-06-05 | 5 | 68 | 15 | 25 | 73 | 87 |
+| 360d | 2025-12-07 | 21 | 165 | 16 | 113 | 100 | 230 |
+| last720d | 2024-12-12 | 73 | 283 | 17 | 357 | 112 | 585 |
 
 ## Release assets
 
@@ -250,6 +250,15 @@ Lowest-scoring checks:
 | [VSCodiumUserSetup-x64-1.143.17232.exe.sha1](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha1) | 80 B | `other` |
 | [VSCodiumUserSetup-x64-1.143.17232.exe.sha256](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha256) | 104 B | `other` |
 
+## Distribution status
+
+Reported by **54** distros on [repology.org](https://repology.org/project/vscodium). **21** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.143.17232` | ✅ latest |
+| Alpine edge | `1.110.11631` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for vscodium lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vscodium` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -259,4 +268,4 @@ Install metadata for vscodium lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:06:20Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T20:48:02Z._
