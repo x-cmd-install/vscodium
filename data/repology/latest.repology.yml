@@ -1,24 +1,26 @@
-- repo: chromebrew
-  srcname: vscodium
-  visiblename: vscodium
-  version: 1.140.06880
-  origversion: null
-  status: outdated
-  summary: VSCodium is Open Source Software Binaries of VSCode with a community-driven default configuration.
-  licenses:
-    - MIT
-- repo: terra_41
+- repo: terra_40
   srcname: codium
   binname: codium
   visiblename: codium
-  version: 1.105.17075
-  origversion: 1.105.17075-1.fc41
+  version: 1.101.03933
+  origversion: 1.101.03933-1.fc40
   status: outdated
   summary: Code editing. Redefined.
   licenses:
     - MIT
   categories:
     - Unspecified
+- repo: nix_stable_26_11
+  srcname: vscodium
+  visiblename: vscodium
+  version: 1.143.17232
+  origversion: null
+  status: newest
+  summary: Open source source code editor developed by Microsoft for Windows, Linux and macOS (VS Code without MS branding/telemetry/licensing)
+  maintainers:
+    - rjl931189261@126.com
+  licenses:
+    - MIT
 - repo: aerynos
   srcname: vscodium
   visiblename: vscodium
@@ -194,6 +196,27 @@
   origversion: null
   status: newest
   summary: VSCodium (Portable)
+- repo: chromebrew
+  srcname: vscodium
+  visiblename: vscodium
+  version: 1.140.06880
+  origversion: null
+  status: outdated
+  summary: VSCodium is Open Source Software Binaries of VSCode with a community-driven default configuration.
+  licenses:
+    - MIT
+- repo: terra_40
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.101.03933
+  origversion: 1.101.03933-1.fc40
+  status: outdated
+  summary: Code editing. Redefined.
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: exherbo
   subrepo: SuperHeron-misc
   srcname: app-editors/VSCodium
@@ -206,6 +229,15 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-editors
+- repo: wikidata
+  srcname: Q111967621
+  visiblename: VSCodium
+  version: 1.135.06055
+  origversion: null
+  status: outdated
+  summary: fork and free licensed binary distribution of Visual Studio Code
+  licenses:
+    - MIT License
 - repo: gentoo
   srcname: app-editors/vscodium
   visiblename: app-editors/vscodium
@@ -442,7 +474,7 @@
     - MIT
 - repo: nix_stable_26_05
   srcname: vscodium-fhs
-  visiblename: vscodium
+  visiblename: codium
   version: 1.116.02821
   origversion: null
   status: outdated
@@ -451,6 +483,31 @@
     - rjl931189261@126.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: vscodium-fhs
+  visiblename: codium
+  version: 1.143.17232
+  origversion: null
+  status: newest
+  summary: Wrapped variant of vscodium which launches in a FHS compatible environment, should allow for easy usage of extensions without nix-specific modifications
+  maintainers:
+    - rjl931189261@126.com
+  licenses:
+    - MIT
+- repo: solus
+  srcname: vscodium
+  binname: vscodium-dbginfo
+  visiblename: vscodium-dbginfo
+  version: 1.135.06055
+  origversion: null
+  status: outdated
+  summary: Debug symbols for vscodium
+  maintainers:
+    - trevor@tbusk.com
+  licenses:
+    - MIT
+  categories:
+    - debug
 - repo: nix_unstable
   srcname: vscodium
   visiblename: vscodium
@@ -599,38 +656,12 @@
     - MIT
   categories:
     - debug
-- repo: solus
-  srcname: vscodium
-  binname: vscodium-dbginfo
-  visiblename: vscodium-dbginfo
-  version: 1.135.06055
-  origversion: null
-  status: outdated
-  summary: Debug symbols for vscodium
-  maintainers:
-    - trevor@tbusk.com
-  licenses:
-    - MIT
-  categories:
-    - debug
-- repo: terra_40
+- repo: terra_41
   srcname: codium
   binname: codium
   visiblename: codium
-  version: 1.101.03933
-  origversion: 1.101.03933-1.fc40
-  status: outdated
-  summary: Code editing. Redefined.
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_40
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.101.03933
-  origversion: 1.101.03933-1.fc40
+  version: 1.105.17075
+  origversion: 1.105.17075-1.fc41
   status: outdated
   summary: Code editing. Redefined.
   licenses:
@@ -697,12 +728,3 @@
     - Apache-2.0 AND LGPL-3.0-or-later AND MIT AND (MIT AND (BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)))
   categories:
     - Unspecified
-- repo: wikidata
-  srcname: Q111967621
-  visiblename: VSCodium
-  version: 1.135.06055
-  origversion: null
-  status: outdated
-  summary: fork and free licensed binary distribution of Visual Studio Code
-  licenses:
-    - MIT License
