@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,375 · **Forks**: 1,950 · **Open issues**: 1,796 · **Contributors**: 134
+- **Stars**: 34,387 · **Forks**: 1,951 · **Open issues**: 1,796 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 275 · **Merged PRs**: 756 · **Open PRs**: 18 · **Closed issues**: 1669 · **Open issues**: 127 · **Commits**: 1954
+- **Releases**: 275 · **Merged PRs**: 756 · **Open PRs**: 18 · **Closed issues**: 1671 · **Open issues**: 125 · **Commits**: 1954
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 8 | 2 | 9 | 4 |
-| last60d | 2026-10-03 | 3 | 19 | 10 | 10 | 27 | 27 |
-| 90d | 2026-09-03 | 4 | 26 | 12 | 16 | 39 | 42 |
-| last180d | 2026-06-05 | 5 | 68 | 15 | 25 | 73 | 87 |
-| 360d | 2025-12-07 | 21 | 165 | 16 | 113 | 100 | 230 |
-| last720d | 2024-12-12 | 73 | 283 | 17 | 357 | 112 | 585 |
+| 30d | 2026-11-04 | 0 | 0 | 8 | 2 | 8 | 4 |
+| last60d | 2026-10-05 | 3 | 19 | 10 | 10 | 27 | 27 |
+| 90d | 2026-09-05 | 4 | 26 | 12 | 16 | 39 | 42 |
+| last180d | 2026-06-07 | 5 | 68 | 15 | 25 | 71 | 87 |
+| 360d | 2025-12-09 | 21 | 165 | 16 | 112 | 100 | 230 |
+| last720d | 2024-12-14 | 72 | 283 | 17 | 358 | 109 | 584 |
 
 ## Release assets
 
@@ -252,7 +252,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **54** distros on [repology.org](https://repology.org/project/vscodium). **21** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+Reported by **56** distros on [repology.org](https://repology.org/project/vscodium). **23** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -268,4 +268,4 @@ Install metadata for vscodium lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:48:02Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:24:45Z._
