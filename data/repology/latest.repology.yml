@@ -1,24 +1,13 @@
-- repo: terra_40
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.101.03933
-  origversion: 1.101.03933-1.fc40
-  status: outdated
-  summary: Code editing. Redefined.
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: nix_stable_26_11
-  srcname: vscodium
-  visiblename: vscodium
+- repo: aur
+  srcname: vscodium-electron-bin
+  binname: vscodium-electron-bin
+  visiblename: vscodium-electron-bin
   version: 1.143.17232
-  origversion: null
+  origversion: 1.143.17232-1
   status: newest
-  summary: Open source source code editor developed by Microsoft for Windows, Linux and macOS (VS Code without MS branding/telemetry/licensing)
+  summary: Free/Libre Open Source Software Binaries of Visual Studio Code.
   maintainers:
-    - rjl931189261@126.com
+    - zxp19821005@aur
   licenses:
     - MIT
 - repo: aerynos
@@ -151,18 +140,6 @@
   licenses:
     - MIT
 - repo: aur
-  srcname: vscodium-electron-bin
-  binname: vscodium-electron-bin
-  visiblename: vscodium-electron-bin
-  version: 1.143.17232
-  origversion: 1.143.17232-1
-  status: newest
-  summary: Free/Libre Open Source Software Binaries of Visual Studio Code.
-  maintainers:
-    - zxp19821005@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: vscodium-git
   binname: vscodium-git
   visiblename: vscodium-git
@@ -205,18 +182,6 @@
   summary: VSCodium is Open Source Software Binaries of VSCode with a community-driven default configuration.
   licenses:
     - MIT
-- repo: terra_40
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.101.03933
-  origversion: 1.101.03933-1.fc40
-  status: outdated
-  summary: Code editing. Redefined.
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: exherbo
   subrepo: SuperHeron-misc
   srcname: app-editors/VSCodium
@@ -229,15 +194,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-editors
-- repo: wikidata
-  srcname: Q111967621
-  visiblename: VSCodium
-  version: 1.135.06055
-  origversion: null
-  status: outdated
-  summary: fork and free licensed binary distribution of Visual Studio Code
-  licenses:
-    - MIT License
 - repo: gentoo
   srcname: app-editors/vscodium
   visiblename: app-editors/vscodium
@@ -472,9 +428,27 @@
     - rjl931189261@126.com
   licenses:
     - MIT
+- repo: rosa_13
+  subrepo: contrib/release
+  srcname: codium
+  binnames:
+    - codium
+    - codium-debuginfo
+    - codium-debugsource
+  visiblename: codium
+  version: 1.135.06055
+  origversion: 1.135.06055-5
+  status: outdated
+  summary: Visual Studio Code without MS branding/telemetry/licensing
+  maintainers:
+    - temap@mail.ru
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
 - repo: nix_stable_26_05
   srcname: vscodium-fhs
-  visiblename: codium
+  visiblename: vscodium
   version: 1.116.02821
   origversion: null
   status: outdated
@@ -484,8 +458,19 @@
   licenses:
     - MIT
 - repo: nix_stable_26_11
+  srcname: vscodium
+  visiblename: vscodium
+  version: 1.143.17232
+  origversion: null
+  status: newest
+  summary: Open source source code editor developed by Microsoft for Windows, Linux and macOS (VS Code without MS branding/telemetry/licensing)
+  maintainers:
+    - rjl931189261@126.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: vscodium-fhs
-  visiblename: codium
+  visiblename: vscodium
   version: 1.143.17232
   origversion: null
   status: newest
@@ -494,20 +479,6 @@
     - rjl931189261@126.com
   licenses:
     - MIT
-- repo: solus
-  srcname: vscodium
-  binname: vscodium-dbginfo
-  visiblename: vscodium-dbginfo
-  version: 1.135.06055
-  origversion: null
-  status: outdated
-  summary: Debug symbols for vscodium
-  maintainers:
-    - trevor@tbusk.com
-  licenses:
-    - MIT
-  categories:
-    - debug
 - repo: nix_unstable
   srcname: vscodium
   visiblename: vscodium
@@ -591,24 +562,15 @@
     - MIT
   categories:
     - Development/Other
-- repo: rosa_13
-  subrepo: contrib/release
-  srcname: codium
-  binnames:
-    - codium
-    - codium-debuginfo
-    - codium-debugsource
-  visiblename: codium
+- repo: wikidata
+  srcname: Q111967621
+  visiblename: VSCodium
   version: 1.135.06055
-  origversion: 1.135.06055-5
+  origversion: null
   status: outdated
-  summary: Visual Studio Code without MS branding/telemetry/licensing
-  maintainers:
-    - temap@mail.ru
+  summary: fork and free licensed binary distribution of Visual Studio Code
   licenses:
-    - MIT
-  categories:
-    - Development/Other
+    - MIT License
 - repo: scoop
   subrepo: extras
   binname: vscodium
@@ -656,6 +618,44 @@
     - MIT
   categories:
     - debug
+- repo: solus
+  srcname: vscodium
+  binname: vscodium-dbginfo
+  visiblename: vscodium-dbginfo
+  version: 1.135.06055
+  origversion: null
+  status: outdated
+  summary: Debug symbols for vscodium
+  maintainers:
+    - trevor@tbusk.com
+  licenses:
+    - MIT
+  categories:
+    - debug
+- repo: terra_40
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.101.03933
+  origversion: 1.101.03933-1.fc40
+  status: outdated
+  summary: Code editing. Redefined.
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_40
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.101.03933
+  origversion: 1.101.03933-1.fc40
+  status: outdated
+  summary: Code editing. Redefined.
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: terra_41
   srcname: codium
   binname: codium
