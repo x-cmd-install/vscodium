@@ -1,15 +1,3 @@
-- repo: exherbo
-  subrepo: SuperHeron-misc
-  srcname: app-editors/VSCodium
-  visiblename: app-editors/VSCodium
-  version: 1.126.04524
-  origversion: null
-  status: outdated
-  summary: Free/Libre Open Source Software Binaries of VS Code
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - app-editors
 - repo: aur
   srcname: vscodium-electron-bin
   binname: vscodium-electron-bin
@@ -22,26 +10,18 @@
     - zxp19821005@aur
   licenses:
     - MIT
-- repo: aur
-  srcname: vscodium-git
-  binname: vscodium-git
-  visiblename: vscodium-git
-  version: 1.95.1.24307.r5.gd598450
-  origversion: 1.95.1.24307.r5.gd598450-1
-  status: rolling
-  summary: Free/Libre Open Source Software Binaries of VSCode (git build from latest commit).
-  maintainers:
-    - cedricroijakkers@aur
-    - daiyam@aur
+- repo: terra_40
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.101.03933
+  origversion: 1.101.03933-1.fc40
+  status: outdated
+  summary: Code editing. Redefined.
   licenses:
     - MIT
-- repo: chocolatey
-  binname: vscodium.install
-  visiblename: VSCodium (Install)
-  version: 1.143.17232
-  origversion: null
-  status: newest
-  summary: VSCodium (Install)
+  categories:
+    - Unspecified
 - repo: aerynos
   srcname: vscodium
   visiblename: vscodium
@@ -56,9 +36,9 @@
   srcname: vscodium
   binname: vscodium
   visiblename: vscodium
-  version: 1.110.11631
-  origversion: 1.110.11631-r1
-  status: outdated
+  version: 1.143.17232
+  origversion: 1.143.17232-r0
+  status: newest
   summary: VSCode without Microsoft branding/telemetry
   maintainers:
     - sodomon2@gmail.com
@@ -69,9 +49,9 @@
   srcname: vscodium
   binname: vscodium-bash-completion
   visiblename: vscodium-bash-completion
-  version: 1.110.11631
-  origversion: 1.110.11631-r1
-  status: outdated
+  version: 1.143.17232
+  origversion: 1.143.17232-r0
+  status: newest
   summary: Bash completions for vscodium
   maintainers:
     - sodomon2@gmail.com
@@ -82,9 +62,9 @@
   srcname: vscodium
   binname: vscodium-zsh-completion
   visiblename: vscodium-zsh-completion
-  version: 1.110.11631
-  origversion: 1.110.11631-r1
-  status: outdated
+  version: 1.143.17232
+  origversion: 1.143.17232-r0
+  status: newest
   summary: Zsh completions for vscodium
   maintainers:
     - sodomon2@gmail.com
@@ -171,6 +151,38 @@
     - hurricanepootis@aur
   licenses:
     - MIT
+- repo: terra_41
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.105.17075
+  origversion: 1.105.17075-1.fc41
+  status: outdated
+  summary: Code editing. Redefined.
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: aur
+  srcname: vscodium-git
+  binname: vscodium-git
+  visiblename: vscodium-git
+  version: 1.95.1.24307.r5.gd598450
+  origversion: 1.95.1.24307.r5.gd598450-1
+  status: rolling
+  summary: Free/Libre Open Source Software Binaries of VSCode (git build from latest commit).
+  maintainers:
+    - cedricroijakkers@aur
+    - daiyam@aur
+  licenses:
+    - MIT
+- repo: chocolatey
+  binname: vscodium.install
+  visiblename: VSCodium (Install)
+  version: 1.143.17232
+  origversion: null
+  status: newest
+  summary: VSCodium (Install)
 - repo: chocolatey
   binname: vscodium.portable
   visiblename: VSCodium (Portable)
@@ -194,6 +206,18 @@
   summary: VSCodium is Open Source Software Binaries of VSCode with a community-driven default configuration.
   licenses:
     - MIT
+- repo: exherbo
+  subrepo: SuperHeron-misc
+  srcname: app-editors/VSCodium
+  visiblename: app-editors/VSCodium
+  version: 1.126.04524
+  origversion: null
+  status: outdated
+  summary: Free/Libre Open Source Software Binaries of VS Code
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - app-editors
 - repo: gentoo
   srcname: app-editors/vscodium
   visiblename: app-editors/vscodium
@@ -629,30 +653,6 @@
   visiblename: codium
   version: 1.101.03933
   origversion: 1.101.03933-1.fc40
-  status: outdated
-  summary: Code editing. Redefined.
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_40
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.101.03933
-  origversion: 1.101.03933-1.fc40
-  status: outdated
-  summary: Code editing. Redefined.
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_41
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.105.17075
-  origversion: 1.105.17075-1.fc41
   status: outdated
   summary: Code editing. Redefined.
   licenses:
