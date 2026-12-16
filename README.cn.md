@@ -48,7 +48,7 @@ x install vscodium
 
 ## 流行度
 
-- **Star**: 34,522 · **Fork**: 1,964 · **开放 issue**: 1,801 · **贡献者**: 135
+- **Star**: 34,529 · **Fork**: 1,964 · **开放 issue**: 1,801 · **贡献者**: 135
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install vscodium
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 10 | 3 | 7 | 4 |
-| last60d | 2026-10-16 | 2 | 8 | 15 | 8 | 22 | 12 |
-| 90d | 2026-09-16 | 3 | 21 | 16 | 15 | 36 | 31 |
-| last180d | 2026-06-18 | 5 | 68 | 20 | 25 | 71 | 87 |
-| 360d | 2025-12-20 | 21 | 158 | 21 | 113 | 101 | 214 |
-| last720d | 2024-12-25 | 69 | 281 | 22 | 351 | 110 | 577 |
+| 30d | 2026-11-16 | 0 | 0 | 10 | 3 | 7 | 4 |
+| last60d | 2026-10-17 | 2 | 8 | 15 | 8 | 21 | 12 |
+| 90d | 2026-09-17 | 3 | 20 | 16 | 15 | 36 | 31 |
+| last180d | 2026-06-19 | 5 | 68 | 20 | 25 | 71 | 87 |
+| 360d | 2025-12-21 | 21 | 155 | 21 | 113 | 101 | 214 |
+| last720d | 2024-12-26 | 69 | 281 | 22 | 351 | 110 | 577 |
 
 ## Release 资产
 
@@ -250,15 +250,6 @@ x install vscodium
 | [VSCodiumUserSetup-x64-1.143.17232.exe.sha1](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha1) | 80 B | `other` |
 | [VSCodiumUserSetup-x64-1.143.17232.exe.sha256](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha256) | 104 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/vscodium) 上共有 **56** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**28** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `1.143.17232` | ✅ latest |
-| Alpine edge | `1.143.17232` | ✅ latest |
-
 ## 改进这些数据
 
 vscodium 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `vscodium` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -268,4 +259,4 @@ vscodium 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T18:59:57Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T11:25:58Z._
