@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,535 · **Forks**: 1,965 · **Open issues**: 1,801 · **Contributors**: 135
+- **Stars**: 34,545 · **Forks**: 1,966 · **Open issues**: 1,801 · **Contributors**: 135
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 1 | 10 | 3 | 7 | 4 |
-| last60d | 2026-10-18 | 2 | 9 | 15 | 8 | 20 | 12 |
-| 90d | 2026-09-18 | 3 | 21 | 16 | 15 | 35 | 31 |
-| last180d | 2026-06-20 | 5 | 69 | 20 | 25 | 71 | 87 |
-| 360d | 2025-12-22 | 21 | 156 | 21 | 113 | 101 | 214 |
-| last720d | 2024-12-27 | 69 | 282 | 22 | 351 | 110 | 577 |
+| 30d | 2026-11-18 | 0 | 1 | 9 | 3 | 7 | 4 |
+| last60d | 2026-10-19 | 2 | 9 | 15 | 8 | 20 | 12 |
+| 90d | 2026-09-19 | 3 | 21 | 16 | 15 | 35 | 31 |
+| last180d | 2026-06-21 | 5 | 69 | 20 | 25 | 70 | 87 |
+| 360d | 2025-12-23 | 21 | 155 | 21 | 113 | 101 | 214 |
+| last720d | 2024-12-28 | 69 | 282 | 22 | 350 | 110 | 577 |
 
 ## Release assets
 
@@ -250,15 +250,6 @@ Lowest-scoring checks:
 | [VSCodiumUserSetup-x64-1.143.17232.exe.sha1](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha1) | 80 B | `other` |
 | [VSCodiumUserSetup-x64-1.143.17232.exe.sha256](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha256) | 104 B | `other` |
 
-## Distribution status
-
-Reported by **56** distros on [repology.org](https://repology.org/project/vscodium). **26** are ✅ on the latest upstream release, **28** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.143.17232` | ✅ latest |
-| Alpine edge | `1.143.17232` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for vscodium lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vscodium` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -268,4 +259,4 @@ Install metadata for vscodium lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:09:41Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:36:48Z._
