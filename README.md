@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,585 · **Forks**: 1,968 · **Open issues**: 1,803 · **Contributors**: 135
+- **Stars**: 34,598 · **Forks**: 1,969 · **Open issues**: 1,804 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 275 · **Merged PRs**: 758 · **Open PRs**: 23 · **Closed issues**: 1676 · **Open issues**: 127 · **Commits**: 1954
+- **Releases**: 275 · **Merged PRs**: 758 · **Open PRs**: 23 · **Closed issues**: 1676 · **Open issues**: 128 · **Commits**: 1954
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 1 | 10 | 2 | 8 | 4 |
-| last60d | 2026-10-23 | 2 | 7 | 16 | 8 | 16 | 4 |
-| 90d | 2026-09-23 | 3 | 21 | 17 | 13 | 35 | 31 |
-| last180d | 2026-06-25 | 5 | 69 | 21 | 25 | 72 | 87 |
-| 360d | 2025-12-27 | 19 | 152 | 21 | 113 | 102 | 213 |
-| last720d | 2025-01-01 | 69 | 282 | 22 | 346 | 111 | 577 |
+| 30d | 2026-11-23 | 0 | 1 | 10 | 1 | 9 | 4 |
+| last60d | 2026-10-24 | 2 | 4 | 15 | 8 | 17 | 4 |
+| 90d | 2026-09-24 | 3 | 21 | 17 | 13 | 36 | 31 |
+| last180d | 2026-06-26 | 5 | 69 | 21 | 25 | 73 | 87 |
+| 360d | 2025-12-28 | 19 | 152 | 21 | 113 | 103 | 213 |
+| last720d | 2025-01-02 | 69 | 282 | 22 | 346 | 112 | 577 |
 
 ## Release assets
 
@@ -259,4 +259,4 @@ Install metadata for vscodium lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:59:04Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:21:27Z._
