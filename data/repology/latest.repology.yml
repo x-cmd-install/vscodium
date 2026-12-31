@@ -1,3 +1,27 @@
+- repo: terra_40
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.101.03933
+  origversion: 1.101.03933-1.fc40
+  status: outdated
+  summary: Code editing. Redefined.
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_41
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.105.17075
+  origversion: 1.105.17075-1.fc41
+  status: outdated
+  summary: Code editing. Redefined.
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: aerynos
   srcname: vscodium
   visiblename: vscodium
@@ -91,6 +115,18 @@
   categories:
     - devel
 - repo: aur
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.143.17232
+  origversion: 1.143.17232-1
+  status: newest
+  summary: VS Code without MS branding/telemetry/licensing. - System-wide Electron edition
+  maintainers:
+    - hiruocha@aur
+  licenses:
+    - MIT
+- repo: aur
   srcname: vscodium
   binname: vscodium
   visiblename: vscodium
@@ -108,7 +144,7 @@
   binname: vscodium-bin
   visiblename: vscodium-bin
   version: 1.143.17232
-  origversion: 1.143.17232-1
+  origversion: 1.143.17232-2
   status: newest
   summary: Binary releases of VS Code without MS branding/telemetry/licensing.
   maintainers:
@@ -137,18 +173,6 @@
   summary: Free/Libre Open Source Software Binaries of Visual Studio Code.
   maintainers:
     - zxp19821005@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.143.17232
-  origversion: 1.143.17232-1
-  status: newest
-  summary: VS Code without MS branding/telemetry/licensing. - System-wide Electron edition
-  maintainers:
-    - hiruocha@aur
   licenses:
     - MIT
 - repo: aur
@@ -206,6 +230,18 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-editors
+- repo: terra_41
+  srcname: codium
+  binname: codium
+  visiblename: codium
+  version: 1.105.17075
+  origversion: 1.105.17075-1.fc41
+  status: outdated
+  summary: Code editing. Redefined.
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: gentoo
   srcname: app-editors/vscodium
   visiblename: app-editors/vscodium
@@ -593,18 +629,6 @@
     - ferenc.kurucz.6351@gmail.com
   categories:
     - development
-- repo: vaur
-  srcname: vscodium-electron
-  binname: vscodium-electron
-  visiblename: vscodium-electron
-  version: 1.143.17232
-  origversion: 1.143.17232-1
-  status: newest
-  summary: VS Code without MS branding/telemetry/licensing. - System-wide Electron edition
-  maintainers:
-    - hurricanepootis@aur
-  licenses:
-    - MIT
 - repo: solus
   srcname: vscodium
   binname: vscodium
@@ -653,42 +677,6 @@
   visiblename: codium
   version: 1.101.03933
   origversion: 1.101.03933-1.fc40
-  status: outdated
-  summary: Code editing. Redefined.
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_40
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.101.03933
-  origversion: 1.101.03933-1.fc40
-  status: outdated
-  summary: Code editing. Redefined.
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_41
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.105.17075
-  origversion: 1.105.17075-1.fc41
-  status: outdated
-  summary: Code editing. Redefined.
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_41
-  srcname: codium
-  binname: codium
-  visiblename: codium
-  version: 1.105.17075
-  origversion: 1.105.17075-1.fc41
   status: outdated
   summary: Code editing. Redefined.
   licenses:
@@ -766,6 +754,18 @@
   summary: Binary releases of VS Code without MS branding/telemetry/licensing.
   maintainers:
     - icelk@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: vscodium-electron
+  binname: vscodium-electron
+  visiblename: vscodium-electron
+  version: 1.143.17232
+  origversion: 1.143.17232-1
+  status: newest
+  summary: VS Code without MS branding/telemetry/licensing. - System-wide Electron edition
+  maintainers:
+    - hurricanepootis@aur
   licenses:
     - MIT
 - repo: vaur
