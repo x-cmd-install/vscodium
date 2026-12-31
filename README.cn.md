@@ -26,7 +26,7 @@ x install vscodium
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.2 / 10**
+总评分: **5.4 / 10**
 
 评分最低的几项:
 
@@ -48,22 +48,22 @@ x install vscodium
 
 ## 流行度
 
-- **Star**: 34,647 · **Fork**: 1,978 · **开放 issue**: 1,807 · **贡献者**: 135
+- **Star**: 34,656 · **Fork**: 1,978 · **开放 issue**: 1,808 · **贡献者**: 135
 
 ## 累计统计
 
-- **发布数**: 275 · **已合并 PR**: 758 · **开放 PR**: 24 · **已关闭 issue**: 1677 · **开放 issue**: 130 · **提交数**: 1954
+- **发布数**: 275 · **已合并 PR**: 760 · **开放 PR**: 22 · **已关闭 issue**: 1677 · **开放 issue**: 131 · **提交数**: 1954
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 1 | 9 | 1 | 10 | 0 |
-| last60d | 2026-10-31 | 0 | 1 | 15 | 3 | 19 | 4 |
-| 90d | 2026-10-01 | 3 | 20 | 17 | 13 | 36 | 31 |
-| last180d | 2026-07-03 | 5 | 62 | 22 | 24 | 76 | 78 |
-| 360d | 2026-01-04 | 19 | 152 | 22 | 110 | 105 | 210 |
-| last720d | 2025-01-09 | 69 | 277 | 23 | 344 | 113 | 563 |
+| 30d | 2026-12-01 | 0 | 3 | 7 | 1 | 11 | 0 |
+| last60d | 2026-11-01 | 0 | 3 | 13 | 3 | 20 | 4 |
+| 90d | 2026-10-02 | 3 | 22 | 15 | 13 | 37 | 31 |
+| last180d | 2026-07-04 | 5 | 64 | 20 | 24 | 77 | 78 |
+| 360d | 2026-01-05 | 19 | 153 | 20 | 108 | 106 | 210 |
+| last720d | 2025-01-10 | 69 | 279 | 21 | 343 | 114 | 561 |
 
 ## Release 资产
 
@@ -250,6 +250,15 @@ x install vscodium
 | [VSCodiumUserSetup-x64-1.143.17232.exe.sha1](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha1) | 80 B | `other` |
 | [VSCodiumUserSetup-x64-1.143.17232.exe.sha256](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha256) | 104 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/vscodium) 上共有 **61** 个发行版报告此项目。**31** 个 ✅ 已是最新上游版本，**27** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `1.143.17232` | ✅ latest |
+| Alpine edge | `1.143.17232` | ✅ latest |
+
 ## 改进这些数据
 
 vscodium 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `vscodium` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -259,4 +268,4 @@ vscodium 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T05:34:49Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T05:36:15Z._
